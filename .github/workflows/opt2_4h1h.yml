@@ -1,6 +1,6 @@
 name: Opcion 2 - Entrada 4H / Salida 1H
 
-"on":
+on:
 schedule:
 - cron: "50 * * * *"
 workflow_dispatch:
@@ -12,9 +12,10 @@ jobs:
 opt2:
 runs-on: ubuntu-latest
 timeout-minutes: 45
+
 steps:
-- name: Checkout
-uses: actions/checkout@v4
+  - name: Checkout
+    uses: actions/checkout@v4
 
   - name: Configurar Python
     uses: actions/setup-python@v5
@@ -34,12 +35,14 @@ uses: actions/checkout@v4
     run: |
       git config user.name "github-actions"
       git config user.email "actions@github.com"
-      git add opt2_4h1h_state.json || true
-      git add opt2_4h1h_trades_log.csv || true
+
+      git add opt2_4h1h_state.json opt2_4h1h_trades_log.csv
+
       if git diff --staged --quiet; then
         echo "Sin cambios para guardar."
         exit 0
       fi
+
       git commit -m "Opcion 2: actualizacion"
       git pull --rebase origin main
       git push origin HEAD:main
