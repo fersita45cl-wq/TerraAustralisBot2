@@ -1,16 +1,8 @@
 {
   "initialized": true,
   "start_date": "2026-10-05",
-  "cash": 964.876527411474,
-  "positions": {
-    "SUSDT": {
-      "entry_date": "2026-10-13",
-      "entry_px": 0.06178,
-      "cost": 52.14112138068745,
-      "last_px": 0.07065,
-      "entry_candle": 1791878400000
-    }
-  },
+  "cash": 1013.0409978873524,
+  "positions": {},
   "above": {
     "0GUSDT": false,
     "1000CATUSDT": false,
@@ -42,7 +34,7 @@
     "ALPINEUSDT": false,
     "ALTUSDT": false,
     "AMATBUSDT": false,
-    "AMCBUSDT": false,
+    "AMCBUSDT": true,
     "AMDBUSDT": false,
     "AMPUSDT": false,
     "AMZNBUSDT": false,
@@ -159,7 +151,7 @@
     "DYDXUSDT": false,
     "DYMUSDT": false,
     "EDENUSDT": false,
-    "EDUUSDT": true,
+    "EDUUSDT": false,
     "EGLDUSDT": false,
     "EIGENUSDT": false,
     "ENAUSDT": false,
@@ -474,7 +466,7 @@
     "WLDUSDT": false,
     "WLFIUSDT": false,
     "WOOUSDT": false,
-    "WUSDT": true,
+    "WUSDT": false,
     "XAIUSDT": false,
     "XAUTUSDT": false,
     "XECUSDT": false,
@@ -555,8 +547,9 @@
     "OSMOUSDT": 1791878400000,
     "SOXSBUSDT": 1791878400000,
     "SUSDT": 1791878400000,
-    "WUSDT": 1791878400000
+    "WUSDT": 1791878400000,
+    "AMCBUSDT": 1791907200000
   },
   "peak_equity": 1042.822427613749,
   "last_summary_date": "2026-10-13"
-  }
+}
