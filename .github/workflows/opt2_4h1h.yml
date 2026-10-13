@@ -1,4 +1,4 @@
-name: Opcion 2 - Entrada 4H / Salida 1H
+name: "Opcion 2 - Entrada 4H / Salida 1H"
 
 on:
 schedule:
