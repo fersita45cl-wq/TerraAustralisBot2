@@ -1,8 +1,16 @@
 {
   "initialized": true,
   "start_date": "2026-10-05",
-  "cash": 1013.0409978873524,
-  "positions": {},
+  "cash": 962.3889479929849,
+  "positions": {
+    "DUSKUSDT": {
+      "entry_date": "2026-10-14",
+      "entry_px": 0.1095,
+      "cost": 50.65204989436762,
+      "last_px": 0.1095,
+      "entry_candle": 1791964800000
+    }
+  },
   "above": {
     "0GUSDT": false,
     "1000CATUSDT": false,
@@ -147,7 +155,7 @@
     "DOLOUSDT": false,
     "DOTUSDT": false,
     "DRAMBUSDT": false,
-    "DUSKUSDT": false,
+    "DUSKUSDT": true,
     "DYDXUSDT": false,
     "DYMUSDT": false,
     "EDENUSDT": false,
@@ -549,7 +557,8 @@
     "SUSDT": 1791878400000,
     "WUSDT": 1791878400000,
     "AMCBUSDT": 1791907200000,
-    "IBMBUSDT": 1791921600000
+    "IBMBUSDT": 1791921600000,
+    "DUSKUSDT": 1791964800000
   },
   "peak_equity": 1042.822427613749,
   "last_summary_date": "2026-10-14"
