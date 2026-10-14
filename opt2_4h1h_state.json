@@ -7,7 +7,7 @@
       "entry_date": "2026-10-14",
       "entry_px": 0.1095,
       "cost": 50.65204989436762,
-      "last_px": 0.1021,
+      "last_px": 0.1023,
       "entry_candle": 1791964800000
     }
   },
@@ -42,7 +42,7 @@
     "ALPINEUSDT": false,
     "ALTUSDT": false,
     "AMATBUSDT": false,
-    "AMCBUSDT": true,
+    "AMCBUSDT": false,
     "AMDBUSDT": false,
     "AMPUSDT": false,
     "AMZNBUSDT": false,
@@ -423,7 +423,7 @@
     "SUIUSDT": false,
     "SUNUSDT": false,
     "SUPERUSDT": false,
-    "SUSDT": true,
+    "SUSDT": false,
     "SUSHIUSDT": false,
     "SXTUSDT": false,
     "SYNUSDT": false,
@@ -463,7 +463,7 @@
     "VETUSDT": false,
     "VIRTUALUSDT": false,
     "VTHOUSDT": false,
-    "WALUSDT": false,
+    "WALUSDT": true,
     "WAXPUSDT": false,
     "WBETHUSDT": false,
     "WBTCUSDT": false,
@@ -507,7 +507,7 @@
     "PDDBUSDT": true,
     "SHAZBUSDT": false,
     "WENBUSDT": false,
-    "ZMBUSDT": true
+    "ZMBUSDT": false
   },
   "last_entry_candle": {
     "MAGICUSDT": 1791532800000,
@@ -558,7 +558,8 @@
     "WUSDT": 1791878400000,
     "AMCBUSDT": 1791907200000,
     "IBMBUSDT": 1791921600000,
-    "DUSKUSDT": 1791964800000
+    "DUSKUSDT": 1791964800000,
+    "WALUSDT": 1791993600000
   },
   "peak_equity": 1042.822427613749,
   "last_summary_date": "2026-10-14"
