@@ -214,7 +214,7 @@
     "HUMAUSDT": false,
     "HYPERUSDT": false,
     "HYPEUSDT": false,
-    "IBMBUSDT": false,
+    "IBMBUSDT": true,
     "ICPUSDT": false,
     "IDUSDT": false,
     "ILVUSDT": false,
@@ -281,7 +281,7 @@
     "MORPHOUSDT": false,
     "MOVEUSDT": false,
     "MOVRUSDT": false,
-    "MRNABUSDT": true,
+    "MRNABUSDT": false,
     "MRVLBUSDT": false,
     "MSFTBUSDT": true,
     "MSTRBUSDT": false,
@@ -363,7 +363,7 @@
     "RIFUSDT": false,
     "RKLBBUSDT": false,
     "RLCUSDT": false,
-    "RLUSDUSDT": true,
+    "RLUSDUSDT": false,
     "ROBOUSDT": false,
     "RONINUSDT": false,
     "ROSEUSDT": false,
@@ -548,8 +548,9 @@
     "SOXSBUSDT": 1791878400000,
     "SUSDT": 1791878400000,
     "WUSDT": 1791878400000,
-    "AMCBUSDT": 1791907200000
+    "AMCBUSDT": 1791907200000,
+    "IBMBUSDT": 1791921600000
   },
   "peak_equity": 1042.822427613749,
-  "last_summary_date": "2026-10-13"
+  "last_summary_date": "2026-10-14"
 }
