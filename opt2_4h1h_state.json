@@ -7,7 +7,7 @@
       "entry_date": "2026-10-14",
       "entry_px": 0.1095,
       "cost": 50.65204989436762,
-      "last_px": 0.1082,
+      "last_px": 0.1098,
       "entry_candle": 1791964800000
     }
   },
@@ -504,7 +504,7 @@
     "ADBEBUSDT": false,
     "FWDIBUSDT": false,
     "HPEBUSDT": false,
-    "PDDBUSDT": true,
+    "PDDBUSDT": false,
     "SHAZBUSDT": false,
     "WENBUSDT": false,
     "ZMBUSDT": false
