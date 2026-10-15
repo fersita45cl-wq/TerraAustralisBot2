@@ -7,7 +7,7 @@
       "entry_date": "2026-10-14",
       "entry_px": 0.1095,
       "cost": 50.65204989436762,
-      "last_px": 0.1013,
+      "last_px": 0.1022,
       "entry_candle": 1791964800000
     }
   },
@@ -411,7 +411,7 @@
     "SPELLUSDT": false,
     "SPKUSDT": false,
     "SPYBUSDT": false,
-    "SQQQBUSDT": false,
+    "SQQQBUSDT": true,
     "SSVUSDT": false,
     "STEEMUSDT": false,
     "STGUSDT": false,
@@ -559,8 +559,9 @@
     "AMCBUSDT": 1791907200000,
     "IBMBUSDT": 1791921600000,
     "DUSKUSDT": 1791964800000,
-    "WALUSDT": 1791993600000
+    "WALUSDT": 1791993600000,
+    "SQQQBUSDT": 1792008000000
   },
   "peak_equity": 1042.822427613749,
-  "last_summary_date": "2026-10-14"
+  "last_summary_date": "2026-10-15"
 }
