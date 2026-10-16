@@ -1,16 +1,8 @@
 {
   "initialized": true,
   "start_date": "2026-10-05",
-  "cash": 962.3889479929849,
-  "positions": {
-    "DUSKUSDT": {
-      "entry_date": "2026-10-14",
-      "entry_px": 0.1095,
-      "cost": 50.65204989436762,
-      "last_px": 0.1102,
-      "entry_candle": 1791964800000
-    }
-  },
+  "cash": 1012.7590579383971,
+  "positions": {},
   "above": {
     "0GUSDT": false,
     "1000CATUSDT": false,
