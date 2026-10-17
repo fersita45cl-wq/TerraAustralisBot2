@@ -501,7 +501,7 @@
     "WENBUSDT": true,
     "ZMBUSDT": false,
     "JPMBUSDT": false,
-    "LLYBUSDT": false,
+    "LLYBUSDT": true,
     "SECZBUSDT": false,
     "USDEBUSDT": false
   },
@@ -559,8 +559,9 @@
     "SQQQBUSDT": 1792008000000,
     "DODOUSDT": 1792065600000,
     "CRMBUSDT": 1792108800000,
-    "WENBUSDT": 1792152000000
+    "WENBUSDT": 1792152000000,
+    "LLYBUSDT": 1792180800000
   },
   "peak_equity": 1042.822427613749,
-  "last_summary_date": "2026-10-16"
+  "last_summary_date": "2026-10-17"
 }
