@@ -1,16 +1,8 @@
 {
   "initialized": true,
   "start_date": "2026-10-05",
-  "cash": 962.1211050414772,
-  "positions": {
-    "AMPUSDT": {
-      "entry_date": "2026-10-19",
-      "entry_px": 0.00091,
-      "cost": 50.637952896919856,
-      "last_px": 0.000861,
-      "entry_candle": 1792396800000
-    }
-  },
+  "cash": 1008.368024022907,
+  "positions": {},
   "above": {
     "0GUSDT": false,
     "1000CATUSDT": false,
