@@ -1,8 +1,16 @@
 {
   "initialized": true,
   "start_date": "2026-10-05",
-  "cash": 1012.7590579383971,
-  "positions": {},
+  "cash": 962.1211050414772,
+  "positions": {
+    "AMPUSDT": {
+      "entry_date": "2026-10-19",
+      "entry_px": 0.00091,
+      "cost": 50.637952896919856,
+      "last_px": 0.00091,
+      "entry_candle": 1792396800000
+    }
+  },
   "above": {
     "0GUSDT": false,
     "1000CATUSDT": false,
@@ -36,7 +44,7 @@
     "AMATBUSDT": false,
     "AMCBUSDT": false,
     "AMDBUSDT": false,
-    "AMPUSDT": false,
+    "AMPUSDT": true,
     "AMZNBUSDT": false,
     "ANIMEUSDT": false,
     "ANKRUSDT": false,
@@ -560,7 +568,8 @@
     "DODOUSDT": 1792065600000,
     "CRMBUSDT": 1792108800000,
     "WENBUSDT": 1792152000000,
-    "LLYBUSDT": 1792180800000
+    "LLYBUSDT": 1792180800000,
+    "AMPUSDT": 1792396800000
   },
   "peak_equity": 1042.822427613749,
   "last_summary_date": "2026-10-19"
