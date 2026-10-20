@@ -1,16 +1,8 @@
 {
   "initialized": true,
   "start_date": "2026-10-05",
-  "cash": 955.0412884337219,
-  "positions": {
-    "GTCUSDT": {
-      "entry_date": "2026-10-20",
-      "entry_px": 0.34191,
-      "cost": 50.41840120114535,
-      "last_px": 0.33456,
-      "entry_candle": 1792440000000
-    }
-  },
+  "cash": 1003.959729296293,
+  "positions": {},
   "above": {
     "0GUSDT": false,
     "1000CATUSDT": false,
