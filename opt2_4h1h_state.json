@@ -7,7 +7,7 @@
       "entry_date": "2026-10-20",
       "entry_px": 0.34191,
       "cost": 50.41840120114535,
-      "last_px": 0.33054,
+      "last_px": 0.32316,
       "entry_candle": 1792440000000
     }
   },
@@ -509,7 +509,7 @@
     "WENBUSDT": true,
     "ZMBUSDT": false,
     "JPMBUSDT": false,
-    "LLYBUSDT": true,
+    "LLYBUSDT": false,
     "SECZBUSDT": false,
     "USDEBUSDT": false
   },
