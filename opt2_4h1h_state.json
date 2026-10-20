@@ -7,7 +7,7 @@
       "entry_date": "2026-10-20",
       "entry_px": 0.34191,
       "cost": 50.41840120114535,
-      "last_px": 0.35151,
+      "last_px": 0.3456,
       "entry_candle": 1792440000000
     }
   },
@@ -68,7 +68,7 @@
     "AUCTIONUSDT": false,
     "AUDIOUSDT": false,
     "AUSDT": false,
-    "AVAUSDT": true,
+    "AVAUSDT": false,
     "AVAXUSDT": false,
     "AVGOBUSDT": false,
     "AVNTUSDT": false,
