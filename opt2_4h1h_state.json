@@ -403,7 +403,7 @@
     "SPELLUSDT": false,
     "SPKUSDT": false,
     "SPYBUSDT": false,
-    "SQQQBUSDT": true,
+    "SQQQBUSDT": false,
     "SSVUSDT": false,
     "STEEMUSDT": false,
     "STGUSDT": false,
@@ -501,7 +501,7 @@
     "WENBUSDT": false,
     "ZMBUSDT": false,
     "JPMBUSDT": false,
-    "LLYBUSDT": false,
+    "LLYBUSDT": true,
     "SECZBUSDT": false,
     "USDEBUSDT": false
   },
@@ -560,7 +560,7 @@
     "DODOUSDT": 1792065600000,
     "CRMBUSDT": 1792108800000,
     "WENBUSDT": 1792152000000,
-    "LLYBUSDT": 1792180800000,
+    "LLYBUSDT": 1792497600000,
     "AMPUSDT": 1792396800000,
     "AVAUSDT": 1792440000000,
     "GTCUSDT": 1792440000000
