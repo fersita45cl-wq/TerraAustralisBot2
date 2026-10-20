@@ -7,14 +7,14 @@
       "entry_date": "2026-10-20",
       "entry_px": 0.4234,
       "cost": 50.41840120114535,
-      "last_px": 0.4234,
+      "last_px": 0.4086,
       "entry_candle": 1792440000000
     },
     "GTCUSDT": {
       "entry_date": "2026-10-20",
       "entry_px": 0.34191,
       "cost": 50.41840120114535,
-      "last_px": 0.34191,
+      "last_px": 0.36909,
       "entry_candle": 1792440000000
     }
   },
