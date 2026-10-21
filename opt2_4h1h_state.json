@@ -214,7 +214,7 @@
     "HUMAUSDT": false,
     "HYPERUSDT": false,
     "HYPEUSDT": false,
-    "IBMBUSDT": false,
+    "IBMBUSDT": true,
     "ICPUSDT": false,
     "IDUSDT": false,
     "ILVUSDT": false,
@@ -553,7 +553,7 @@
     "SUSDT": 1791878400000,
     "WUSDT": 1791878400000,
     "AMCBUSDT": 1791907200000,
-    "IBMBUSDT": 1792137600000,
+    "IBMBUSDT": 1792526400000,
     "DUSKUSDT": 1791964800000,
     "WALUSDT": 1791993600000,
     "SQQQBUSDT": 1792008000000,
@@ -566,5 +566,5 @@
     "GTCUSDT": 1792440000000
   },
   "peak_equity": 1042.822427613749,
-  "last_summary_date": "2026-10-20"
+  "last_summary_date": "2026-10-21"
 }
