@@ -1,20 +1,13 @@
 {
   "initialized": true,
   "start_date": "2026-10-05",
-  "cash": 902.7262979248248,
+  "cash": 950.1973573708352,
   "positions": {
-    "AWEUSDT": {
-      "entry_date": "2026-11-01",
-      "entry_px": 0.07379,
-      "cost": 50.15146099582361,
-      "last_px": 0.07709,
-      "entry_candle": 1793476800000
-    },
     "BEAMXUSDT": {
       "entry_date": "2026-11-01",
       "entry_px": 0.0052,
       "cost": 50.15146099582361,
-      "last_px": 0.005904,
+      "last_px": 0.005494,
       "entry_candle": 1793476800000
     }
   },
