@@ -1,16 +1,8 @@
 {
   "initialized": true,
   "start_date": "2026-10-05",
-  "cash": 950.1973573708352,
-  "positions": {
-    "BEAMXUSDT": {
-      "entry_date": "2026-11-01",
-      "entry_px": 0.0052,
-      "cost": 50.15146099582361,
-      "last_px": 0.005413,
-      "entry_candle": 1793476800000
-    }
-  },
+  "cash": 1000.009331553764,
+  "positions": {},
   "above": {
     "0GUSDT": false,
     "1000CATUSDT": false,
