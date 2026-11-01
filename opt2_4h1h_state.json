@@ -7,14 +7,14 @@
       "entry_date": "2026-11-01",
       "entry_px": 0.07379,
       "cost": 50.15146099582361,
-      "last_px": 0.07379,
+      "last_px": 0.07305,
       "entry_candle": 1793476800000
     },
     "BEAMXUSDT": {
       "entry_date": "2026-11-01",
       "entry_px": 0.0052,
       "cost": 50.15146099582361,
-      "last_px": 0.0052,
+      "last_px": 0.00506,
       "entry_candle": 1793476800000
     }
   },
