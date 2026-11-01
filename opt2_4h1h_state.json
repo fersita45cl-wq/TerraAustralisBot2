@@ -7,14 +7,14 @@
       "entry_date": "2026-11-01",
       "entry_px": 0.07379,
       "cost": 50.15146099582361,
-      "last_px": 0.07433,
+      "last_px": 0.07709,
       "entry_candle": 1793476800000
     },
     "BEAMXUSDT": {
       "entry_date": "2026-11-01",
       "entry_px": 0.0052,
       "cost": 50.15146099582361,
-      "last_px": 0.005837,
+      "last_px": 0.005904,
       "entry_candle": 1793476800000
     }
   },
@@ -334,7 +334,7 @@
     "ORCLBUSDT": false,
     "ORDIUSDT": false,
     "OSMOUSDT": false,
-    "PARTIUSDT": true,
+    "PARTIUSDT": false,
     "PAXGUSDT": false,
     "PENDLEUSDT": false,
     "PENGUUSDT": false,
