@@ -64,7 +64,7 @@
     "AVAXUSDT": false,
     "AVGOBUSDT": false,
     "AVNTUSDT": false,
-    "AWEUSDT": true,
+    "AWEUSDT": false,
     "AXLUSDT": false,
     "AXSUSDT": false,
     "AXTIBUSDT": false,
@@ -585,5 +585,5 @@
     "BEAMXUSDT": 1793476800000
   },
   "peak_equity": 1042.822427613749,
-  "last_summary_date": "2026-11-01"
+  "last_summary_date": "2026-11-02"
 }
