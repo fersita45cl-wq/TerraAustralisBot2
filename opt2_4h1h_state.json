@@ -403,7 +403,7 @@
     "SPELLUSDT": false,
     "SPKUSDT": false,
     "SPYBUSDT": false,
-    "SQQQBUSDT": false,
+    "SQQQBUSDT": true,
     "SSVUSDT": false,
     "STEEMUSDT": false,
     "STGUSDT": false,
@@ -566,7 +566,7 @@
     "IBMBUSDT": 1792526400000,
     "DUSKUSDT": 1791964800000,
     "WALUSDT": 1791993600000,
-    "SQQQBUSDT": 1792008000000,
+    "SQQQBUSDT": 1793649600000,
     "DODOUSDT": 1792065600000,
     "CRMBUSDT": 1792108800000,
     "WENBUSDT": 1793476800000,
@@ -585,5 +585,5 @@
     "BEAMXUSDT": 1793476800000
   },
   "peak_equity": 1042.822427613749,
-  "last_summary_date": "2026-11-02"
+  "last_summary_date": "2026-11-03"
 }
