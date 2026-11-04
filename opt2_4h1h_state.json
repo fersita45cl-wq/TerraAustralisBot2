@@ -465,7 +465,7 @@
     "WINUSDT": false,
     "WLDUSDT": false,
     "WLFIUSDT": false,
-    "WOOUSDT": false,
+    "WOOUSDT": true,
     "WUSDT": false,
     "XAIUSDT": false,
     "XAUTUSDT": false,
@@ -582,7 +582,8 @@
     "REZUSDT": 1793188800000,
     "SKHYBUSDT": 1793188800000,
     "AWEUSDT": 1793476800000,
-    "BEAMXUSDT": 1793476800000
+    "BEAMXUSDT": 1793476800000,
+    "WOOUSDT": 1793764800000
   },
   "peak_equity": 1042.822427613749,
   "last_summary_date": "2026-11-04"
