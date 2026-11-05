@@ -340,7 +340,7 @@
     "PSGUSDT": false,
     "PUMPUSDT": false,
     "PUNDIXUSDT": false,
-    "PYPLBUSDT": false,
+    "PYPLBUSDT": true,
     "PYTHUSDT": false,
     "QCOMBUSDT": false,
     "QIUSDT": false,
@@ -510,7 +510,7 @@
     "RWUSDUSDT": false,
     "UVXYBUSDT": false,
     "BOTBUSDT": false,
-    "BRKBBUSDT": false,
+    "BRKBBUSDT": true,
     "KSTRBUSDT": false,
     "TMFBUSDT": false,
     "VSTBUSDT": false
@@ -546,7 +546,7 @@
     "OGNUSDT": 1791460800000,
     "NFLXBUSDT": 1791518400000,
     "RDDTBUSDT": 1791518400000,
-    "PYPLBUSDT": 1791547200000,
+    "PYPLBUSDT": 1793822400000,
     "STRKUSDT": 1791547200000,
     "UUSDT": 1791576000000,
     "BATUSDT": 1791590400000,
@@ -583,8 +583,9 @@
     "SKHYBUSDT": 1793188800000,
     "AWEUSDT": 1793476800000,
     "BEAMXUSDT": 1793476800000,
-    "WOOUSDT": 1793764800000
+    "WOOUSDT": 1793764800000,
+    "BRKBBUSDT": 1793822400000
   },
   "peak_equity": 1042.822427613749,
-  "last_summary_date": "2026-11-04"
+  "last_summary_date": "2026-11-05"
 }
