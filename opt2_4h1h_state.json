@@ -340,7 +340,7 @@
     "PSGUSDT": false,
     "PUMPUSDT": false,
     "PUNDIXUSDT": false,
-    "PYPLBUSDT": true,
+    "PYPLBUSDT": false,
     "PYTHUSDT": false,
     "QCOMBUSDT": false,
     "QIUSDT": false,
@@ -501,7 +501,7 @@
     "WENBUSDT": true,
     "ZMBUSDT": false,
     "JPMBUSDT": false,
-    "LLYBUSDT": true,
+    "LLYBUSDT": false,
     "SECZBUSDT": false,
     "USDEBUSDT": false,
     "BBBUSDT": false,
@@ -587,5 +587,5 @@
     "BRKBBUSDT": 1793822400000
   },
   "peak_equity": 1042.822427613749,
-  "last_summary_date": "2026-11-05"
+  "last_summary_date": "2026-11-06"
 }
