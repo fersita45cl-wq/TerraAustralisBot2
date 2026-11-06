@@ -513,7 +513,12 @@
     "BRKBBUSDT": true,
     "KSTRBUSDT": false,
     "TMFBUSDT": false,
-    "VSTBUSDT": false
+    "VSTBUSDT": false,
+    "APPBUSDT": false,
+    "BSPBUSDT": false,
+    "GEVBUSDT": false,
+    "SKDDBUSDT": true,
+    "SKUUBUSDT": false
   },
   "last_entry_candle": {
     "MAGICUSDT": 1791532800000,
