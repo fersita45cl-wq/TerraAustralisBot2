@@ -514,7 +514,7 @@
     "KSTRBUSDT": false,
     "TMFBUSDT": false,
     "VSTBUSDT": false,
-    "APPBUSDT": false,
+    "APPBUSDT": true,
     "BSPBUSDT": false,
     "GEVBUSDT": false,
     "SKDDBUSDT": true,
@@ -589,7 +589,8 @@
     "AWEUSDT": 1793476800000,
     "BEAMXUSDT": 1793476800000,
     "WOOUSDT": 1793764800000,
-    "BRKBBUSDT": 1793822400000
+    "BRKBBUSDT": 1793822400000,
+    "APPBUSDT": 1793966400000
   },
   "peak_equity": 1042.822427613749,
   "last_summary_date": "2026-11-06"
