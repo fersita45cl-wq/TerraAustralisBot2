@@ -17,7 +17,7 @@
     "ACEUSDT": false,
     "ACHUSDT": false,
     "ACMUSDT": false,
-    "ACTUSDT": false,
+    "ACTUSDT": true,
     "ADAUSDT": false,
     "ADXUSDT": false,
     "AEROUSDT": false,
@@ -590,7 +590,8 @@
     "BEAMXUSDT": 1793476800000,
     "WOOUSDT": 1793764800000,
     "BRKBBUSDT": 1793822400000,
-    "APPBUSDT": 1793966400000
+    "APPBUSDT": 1793966400000,
+    "ACTUSDT": 1794024000000
   },
   "peak_equity": 1042.822427613749,
   "last_summary_date": "2026-11-07"
