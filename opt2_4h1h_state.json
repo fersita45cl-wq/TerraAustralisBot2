@@ -308,7 +308,7 @@
     "OGNUSDT": false,
     "OGUSDT": false,
     "ONDOUSDT": false,
-    "ONEUSDT": true,
+    "ONEUSDT": false,
     "ONGUSDT": false,
     "ONTUSDT": false,
     "OPENUSDT": false,
@@ -517,7 +517,7 @@
     "APPBUSDT": true,
     "BSPBUSDT": false,
     "GEVBUSDT": false,
-    "SKDDBUSDT": true,
+    "SKDDBUSDT": false,
     "SKUUBUSDT": false
   },
   "last_entry_candle": {
