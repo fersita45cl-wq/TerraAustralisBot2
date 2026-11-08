@@ -308,7 +308,7 @@
     "OGNUSDT": false,
     "OGUSDT": false,
     "ONDOUSDT": false,
-    "ONEUSDT": false,
+    "ONEUSDT": true,
     "ONGUSDT": false,
     "ONTUSDT": false,
     "OPENUSDT": false,
@@ -398,7 +398,7 @@
     "SOMIUSDT": false,
     "SOPHUSDT": false,
     "SOXLBUSDT": false,
-    "SOXSBUSDT": true,
+    "SOXSBUSDT": false,
     "SPCXBUSDT": false,
     "SPELLUSDT": false,
     "SPKUSDT": false,
@@ -591,8 +591,9 @@
     "WOOUSDT": 1793764800000,
     "BRKBBUSDT": 1793822400000,
     "APPBUSDT": 1793966400000,
-    "ACTUSDT": 1794024000000
+    "ACTUSDT": 1794024000000,
+    "ONEUSDT": 1794081600000
   },
   "peak_equity": 1042.822427613749,
-  "last_summary_date": "2026-11-07"
+  "last_summary_date": "2026-11-08"
 }
