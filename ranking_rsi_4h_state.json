@@ -1,7 +1,7 @@
 {
-  "last_candle_close_utc": "2026-12-18 03:59 UTC",
+  "last_candle_close_utc": "2026-12-18 11:59 UTC",
   "spot_symbols_scanned": 537,
   "spot_errors": 0,
-  "alpha_symbols_scanned": 292,
+  "alpha_symbols_scanned": 278,
   "alpha_errors": 0
 }
